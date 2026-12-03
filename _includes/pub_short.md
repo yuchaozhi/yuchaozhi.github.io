@@ -108,6 +108,30 @@
   </div>
 </div>
 
+<!-- AAAI 2027 -->
+<div class="publication-entry" data-tags="conference spatiotemporal spatiotemporal-forecasting traffic-flow with-code">
+  <div class="publication-header">
+    <span class="type-badge conference">Conference</span>
+    <span class="venue-badge">CCF A类会议 · AAAI</span>
+  </div>
+  <div class="publication-title">
+    MARULA: Modular Arithmetic for Retained-Source Unlearning and Lifecycle Alignment in Regional Traffic Forecasting
+  </div>
+  <div class="publication-authors">
+    Zhiteng Hou<sup>†</sup>, <strong>Chaozhi Yu<sup>†</sup></strong>, Zhizhe Lin, Chunjie Cao, Hai Xie, Teng Zhou
+  </div>
+  <div class="publication-venue-line">
+    <span class="publication-venue">AAAI Conference on Artificial Intelligence</span>
+    <span class="pub-year-inline">2027</span>
+    <div class="publication-actions">
+      \cite{hou2027marula}
+      <a href="https://github.com/ahouyun/MARULA" class="action-btn code-btn" target="_blank">
+        <i class="fa-brands fa-github"></i> Code
+      </a>
+    </div>
+  </div>
+</div>
+
 <!-- Computational Statistics 2026 -->
 <div class="publication-entry" data-tags="machine learning">
   <div class="publication-header">
