@@ -1,4 +1,4 @@
-# 🔥 最新动态
+# <span class="sec-icon">🔥</span>最新动态
 
 {::options parse_block_html="true" /}
 <div class="news-scroll-container about-text" markdown="1">

@@ -1,4 +1,4 @@
-# <span style="font-size: 1.2em; margin-right: 0.2em;">🏷</span> 关于我
+# <span class="sec-icon"><span style="font-size: 1.2em;">🏷</span></span>关于我
 
 {::options parse_block_html="true" /}
 <div class="about-text">
@@ -7,7 +7,7 @@
 
 欢迎硕士、博士研究生以及科研热情的本科生与我交流合作，一起开展科研与学习。若对相关研究方向感兴趣，欢迎随时与我联系。有意向加入课题组的同学请加我的微信或发送Email到我的邮箱。
 
-# <span style="font-size: 0.85em; margin-right: 0.2em;">🔬</span> 研究兴趣与方向
+# <span class="sec-icon"><span style="font-size: 0.85em;">🔬</span></span>研究兴趣与方向
 
 时空数据挖掘、大数据与人工智能、时间序列分析、机器学习、复杂网络、交通态势感知与预测、城市计算、图神经网络、组合优化、预测与决策、控制。
 

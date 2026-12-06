@@ -1,4 +1,4 @@
-# 🔥 News
+# <span class="sec-icon">🔥</span>News
 
 {::options parse_block_html="true" /}
 <div class="news-scroll-container" style="text-align: justify;" markdown="1">

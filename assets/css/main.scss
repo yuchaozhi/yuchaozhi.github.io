@@ -61,6 +61,14 @@
   }
 }
 
+/* Section heading icon: fixed box so every title starts at the same x position */
+h1 .sec-icon {
+  display: inline-block;
+  width: 1.2em;
+  text-align: center;
+  margin-right: 0.4em;
+}
+
 /* Funding section - custom word spacing */
 .funding-text,
 .funding-text p,

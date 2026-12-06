@@ -18,6 +18,9 @@ lang: zh
 <span class='anchor' id='-publications'></span>
 {% include pub_short.md title="学术论文" %}
 
+<span class='anchor' id='-journal-reviewers'></span>
+{% include reviewers.md title="期刊审稿" %}
+
 <span class='anchor' id='-honors-and-awards'></span>
 {% include_relative includes/honers_zh.md %}
 

@@ -1,4 +1,4 @@
-# <i class="fas fa-coins" style="color: #333333; margin-right: 0.75em;"></i>Funding
+# <span class="sec-icon"><i class="fas fa-coins" style="color: #333333;"></i></span>Funding
 
 {::options parse_block_html="true" /}
 <div class="funding-text about-text">

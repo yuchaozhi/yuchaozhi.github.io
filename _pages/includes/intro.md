@@ -1,4 +1,4 @@
-# <span style="font-size: 1.2em; margin-right: 0.2em;">🏷</span> About Me
+# <span class="sec-icon"><span style="font-size: 1.2em;">🏷</span></span>About Me
 
 {::options parse_block_html="true" /}
 <div class="about-text">
@@ -11,7 +11,7 @@ I warmly welcome master's students, Ph.D. students, and motivated undergraduate 
 
 <!-- My research interest includes Spatiotemporal Data Mining, Time Series Analysis, Machine Learning, Intelligent Transportation System and Traffic Flow Forecasting. -->
 
-# <span style="font-size: 0.85em; margin-right: 0.2em;">🔬</span> Research Interests and Areas
+# <span class="sec-icon"><span style="font-size: 0.85em;">🔬</span></span>Research Interests and Areas
 
 Spatiotemporal Data Mining, Big Data and Artificial Intelligence, Time Series Analysis, Machine Learning, Complex Networks, Traffic Situation Awareness and Forecasting, Urban Computing, Graph Neural Networks, Combinatorial Optimization, Prediction and Decision-Making, Control.
 

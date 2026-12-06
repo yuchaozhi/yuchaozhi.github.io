@@ -1,4 +1,4 @@
-# 🎖 Honors and Awards
+# <span class="sec-icon">🎖</span>Honors and Awards
 
 <!-- - *2025.06* Role Model of Yefeng College Hainan University
 - *2024.12* The Second Prize in the 21st Huawei Cup China Postgraduate Mathematical Modeling Competition
